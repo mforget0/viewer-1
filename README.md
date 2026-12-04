@@ -8,3 +8,7 @@ Single-file WebGL viewer (`index.html`, works offline once loaded).
 - GPS needs HTTPS — open via GitHub Pages, not as a local file.
 
 Indicative only — not a survey.
+
+## 179 Dixons Road, Burringbar (Tweed Shire) — `179-dixons-road.html`
+
+Lot 6 DP10913. Layers: Tweed LEP 2014 zoning (incl. Deferred Matter → Tweed LEP 2000), bushfire prone land, NSW Biodiversity Values map. Indicative only.
